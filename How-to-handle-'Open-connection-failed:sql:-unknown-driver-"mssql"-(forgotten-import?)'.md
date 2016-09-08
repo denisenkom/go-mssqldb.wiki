@@ -11,3 +11,5 @@ However ... after changing back to  import _ "github.com/denisenkom/go-mssqldb" 
 
 I also had to change the main function name from 'simplemain' to 'main' for some reason before it would compile.
 
+See http://stackoverflow.com/questions/39381968/why-would-open-connection-failedsql-unknown-driver-mssql-forgotten-import
+
